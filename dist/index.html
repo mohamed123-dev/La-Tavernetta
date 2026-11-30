@@ -7,39 +7,66 @@
   <title>La Tavernetta · La Marsa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Cormorant+Garamond&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Crimson+Text&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="interactions.js" defer></script>
 </head>
-<body class="split">
+<body class="trattoria">
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="wrap">
     <a class="wordmark" href="#contenu">La Tavernetta</a>
-    <nav aria-label="Navigation principale"><a href="#cuisine">La cuisine</a><a href="#visite">Nous trouver</a></nav>
+    <nav aria-label="Navigation principale"><a href="#cuisine">Cuisine</a><a href="#menu">Menu</a><a href="#avis">Avis</a><a href="#contact">Réserver</a><a href="#visite">Adresse</a></nav>
   </header>
+  <div class="page-progress" aria-hidden="true"></div>
   <main id="contenu">
     <section class="hero wrap">
       <div class="hero-copy">
         <p class="kicker">La Marsa · Grand Tunis</p>
         <h1>La Tavernetta</h1>
         <p class="tagline">Les classiques de la trattoria</p>
-        <a class="button" href="#cuisine">Découvrir la cuisine</a>
+        <a class="button" href="#menu">Voir le menu</a>
       </div>
       <figure class="hero-photo">
-        <img src="assets/cuisine.jpg" alt="" width="768" height="512" fetchpriority="high">
+        <img src="assets/editorial.jpg" alt="" width="396" height="396" fetchpriority="high">
         <figcaption>Photo d’illustration</figcaption>
       </figure>
     </section>
     <section class="cuisine" id="cuisine">
       <div class="wrap">
         <p class="kicker">La cuisine</p>
-        <h2>À la carte.</h2>
+        <h2>Les classiques italiens.</h2>
         <p class="intro">Une adresse italienne à La Marsa, entre pâtes et desserts classiques.</p>
-        <ul class="cards">
-        <li><h3>Raviolis et gnocchis</h3><p>Deux classiques de la carte.</p></li>
-        <li><h3>Pizza</h3><p>À partager ou à choisir en plat principal.</p></li>
-        <li><h3>Tiramisu</h3><p>Un dessert italien pour terminer le repas.</p></li>
+        <ul class="cards" aria-label="Catégories de la carte">
+          <li><a class="dish-link" href="#carte-1"><div class="dish-image"><img src="assets/specialite-1.jpg" alt="" width="480" height="312" loading="lazy"></div><h3>Raviolis et gnocchis</h3></a></li>
+          <li><a class="dish-link" href="#carte-2"><div class="dish-image"><img src="assets/specialite-2.jpg" alt="" width="480" height="312" loading="lazy"></div><h3>Pizza</h3></a></li>
+          <li><a class="dish-link" href="#carte-3"><div class="dish-image"><img src="assets/specialite-3.jpg" alt="" width="480" height="312" loading="lazy"></div><h3>Tiramisu</h3></a></li>
         </ul>
-        <a class="button outline" href="https://www.tripadvisor.fr/Restaurant_Review-g297946-d10874807-Reviews-La_Tavernetta-La_Marsa_Tunis_Governorate.html">Consulter la fiche</a>
+      </div>
+    </section>
+    <section class="menu" id="menu">
+      <div class="wrap menu-layout">
+        <div><p class="kicker">Menu</p><h2>La carte.</h2><p class="intro">Découvrez la sélection, puis consultez les informations du restaurant pour la carte complète.</p><a class="button outline" href="https://www.tripadvisor.fr/Restaurant_Review-g297946-d10874807-Reviews-La_Tavernetta-La_Marsa_Tunis_Governorate.html">Consulter la fiche</a></div>
+        <div class="menu-list">
+          <details id="carte-1"><summary>Raviolis et gnocchis</summary><p>Deux classiques de la carte.</p></details>
+          <details id="carte-2"><summary>Pizza</summary><p>À partager ou à choisir en plat principal.</p></details>
+          <details id="carte-3"><summary>Tiramisu</summary><p>Un dessert italien pour terminer le repas.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="reviews" id="avis">
+      <div class="wrap review-layout">
+        <div><p class="kicker">Google Maps</p><h2>Avis des clients.</h2></div>
+        <div class="review-panel">
+          <span class="reviews-emblem" aria-hidden="true">☆</span>
+          <p>Retrouvez les notes et les avis des visiteurs sur la fiche Google Maps du restaurant.</p>
+          <a class="button outline" href="https://www.google.com/maps/search/?api=1&amp;query=La+Tavernetta+La+Marsa+Tunis">Lire les avis sur Google Maps</a>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-layout">
+        <h2>Réserver.</h2>
+        <div><p>Demandez une table et confirmez la date et le nombre de convives auprès du restaurant.</p><a class="button" href="tel:+21652249323">Réserver par téléphone</a></div>
       </div>
     </section>
     <section class="visit wrap" id="visite">
